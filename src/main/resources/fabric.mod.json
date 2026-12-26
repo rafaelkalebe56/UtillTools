@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "utilstools",
+  "version": "${version}",
+  "name": "UtilsTools",
+  "description": "Mod client-side para Minecraft Java 1.21.11, com HUD, qualidade de vida, Dark GUI 1.21.11 integrado aos recursos do mod, timers de efeitos, câmera sem tremor de dano, Mob em Foco, Shulker Preview, Freecam, direção cardinal integrada às coordenadas e Dynamic Lights configurável por intensidade de item e entidade. A Freecam bloqueia somente ataques contra alvos que o jogador real não pode alcançar, evitando pacotes de ataque inválidos em mundos locais sem alterar ataques válidos.",
+  "authors": [
+    "UtilsTools contributors"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/utilstools/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "br.com.rafa.utilstools.UtilsToolsClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "utilstools.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*",
+    "iris": "*"
+  }
+}

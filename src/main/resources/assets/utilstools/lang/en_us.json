@@ -1,0 +1,16 @@
+{
+  "key.category.utilstools.main": "UtilsTools",
+  "key.utilstools.zoom": "Zoom",
+  "key.utilstools.brightness": "Toggle maximum brightness",
+  "key.utilstools.coordinates_hud": "Toggle Coordinates HUD",
+  "key.utilstools.freecam": "Toggle Freecam",
+  "message.utilstools.freecam.enabled": "Freecam enabled",
+  "message.utilstools.freecam.disabled": "Freecam disabled",
+  "direction.utilstools.north": "North",
+  "direction.utilstools.south": "South",
+  "direction.utilstools.east": "East",
+  "direction.utilstools.west": "West",
+  "tooltip.utilstools.shulker_preview.contains.one": "Contains %s stack",
+  "tooltip.utilstools.shulker_preview.contains.many": "Contains %s stacks",
+  "tooltip.utilstools.shulker_preview.empty": "Empty"
+}

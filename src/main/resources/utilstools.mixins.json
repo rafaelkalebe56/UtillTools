@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "package": "br.com.rafa.utilstools.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "utilstools-refmap.json",
+  "client": [
+    "GameRendererMixin",
+    "MouseHandlerMixin",
+    "GuiHotbarMixin",
+    "ScreenEffectRendererMixin",
+    "LightTextureMixin",
+    "ChatComponentMixin",
+    "ChatDrawingBackgroundMixin",
+    "ChatDrawingFocusedMixin",
+    "DamageCameraMixin",
+    "ItemStackTooltipMixin",
+    "FreecamCameraMixin",
+    "EntityTurnMixin",
+    "ClientInputAccessor",
+    "KeyboardInputMixin",
+    "ItemInHandRendererMixin",
+    "CreativeInventoryScreenMixin",
+    "DynamicLightLevelMixin",
+    "DynamicLightEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

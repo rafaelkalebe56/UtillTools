@@ -1,0 +1,68 @@
+{
+  "configVersion": 9,
+  "armor": {
+    "enabled": true,
+    "showOffHand": true,
+    "yellowThreshold": 0.35,
+    "redThreshold": 0.1,
+    "whiteColor": -1,
+    "yellowColor": -11205,
+    "redColor": -47803
+  },
+  "zoom": {
+    "enabled": true,
+    "defaultMultiplier": 3.0,
+    "minimumMultiplier": 1.5,
+    "maximumMultiplier": 10.0,
+    "step": 0.5,
+    "sensitivityMultiplier": 0.1,
+    "smoothing": 0.42
+  },
+  "fps": {
+    "enabled": true
+  },
+  "brightness": {
+    "enabled": true,
+    "startsEnabled": true
+  },
+  "chat": {
+    "enabled": true,
+    "backgroundOpacity": 0.0,
+    "entryAnimation": true,
+    "animationDurationMs": 400,
+    "animationOffsetPx": 14.0
+  },
+  "sprint": {
+    "enabled": true
+  },
+  "fire": {
+    "enabled": true,
+    "heightScale": 0.82,
+    "verticalOffset": 0.0
+  },
+  "scoreboard": {
+    "enabled": true
+  },
+  "hotbar": {
+    "enabled": true,
+    "durationMs": 125
+  },
+  "coordinates": {
+    "enabled": true
+  },
+  "potionTimers": {
+    "enabled": true,
+    "yellowThreshold": 0.35,
+    "redThreshold": 0.1,
+    "whiteColor": -1,
+    "yellowColor": -11205,
+    "redColor": -47803
+  },
+  "mobFocus": {
+    "enabled": true,
+    "bossBarEntityIds": [
+      "minecraft:ender_dragon",
+      "minecraft:wither"
+    ]
+  }
+}
